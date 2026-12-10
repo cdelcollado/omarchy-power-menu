@@ -1,0 +1,16 @@
+{
+  "panel.title": "Energia",
+  "panel.uptime": "ATIVO HÁ %1",
+  "uptime.day": { "one": "%1 dia", "other": "%1 dias" },
+  "uptime.hour": { "one": "%1 hora", "other": "%1 horas" },
+  "uptime.minute": { "one": "%1 minuto", "other": "%1 minutos" },
+  "uptime.zeroMinutes": "0 minutos",
+  "action.lock": "Bloquear",
+  "action.logout": "Sair",
+  "action.suspend": "Suspender",
+  "action.hibernate": "Hibernar",
+  "action.reboot": "Reiniciar",
+  "action.shutdown": "Desligar",
+  "confirm.message": "%1 agora?",
+  "confirm.fallback": "Confirmar"
+}

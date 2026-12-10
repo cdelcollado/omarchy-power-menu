@@ -1,0 +1,16 @@
+{
+  "panel.title": "Power",
+  "panel.uptime": "UP %1",
+  "uptime.day": { "one": "%1 day", "other": "%1 days" },
+  "uptime.hour": { "one": "%1 hour", "other": "%1 hours" },
+  "uptime.minute": { "one": "%1 minute", "other": "%1 minutes" },
+  "uptime.zeroMinutes": "0 minutes",
+  "action.lock": "Lock",
+  "action.logout": "Logout",
+  "action.suspend": "Suspend",
+  "action.hibernate": "Hibernate",
+  "action.reboot": "Reboot",
+  "action.shutdown": "Shutdown",
+  "confirm.message": "%1 now?",
+  "confirm.fallback": "Confirm"
+}
